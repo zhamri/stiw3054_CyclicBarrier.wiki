@@ -1,1 +1,6 @@
 1. https://docs.oracle.com/en/java/javase/16/docs/api/java.base/java/util/concurrent/CyclicBarrier.html
+
+
+#### Other References:
+1. https://www.geeksforgeeks.org/java-util-concurrent-cyclicbarrier-java/
+1. http://tutorials.jenkov.com/java-util-concurrent/cyclicbarrier.html
